@@ -3,7 +3,10 @@ defmodule Google.Type.Money do
   Represents an amount of money with its currency type.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Money",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :currency_code, 1, type: :string, json_name: "currencyCode"
   field :units, 2, type: :int64

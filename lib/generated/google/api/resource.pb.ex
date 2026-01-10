@@ -4,7 +4,11 @@ defmodule Google.Api.ResourceDescriptor.History do
   resource pattern.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.api.ResourceDescriptor.History",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :HISTORY_UNSPECIFIED, 0
   field :ORIGINALLY_SINGLE_PATTERN, 1
@@ -16,7 +20,11 @@ defmodule Google.Api.ResourceDescriptor.Style do
   A flag representing a specific style that a resource claims to conform to.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.api.ResourceDescriptor.Style",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :STYLE_UNSPECIFIED, 0
   field :DECLARATIVE_FRIENDLY, 1
@@ -73,7 +81,10 @@ defmodule Google.Api.ResourceDescriptor do
         pattern: "billingAccounts/{billing_account}/logs/{log}"
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.ResourceDescriptor",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type, 1, type: :string
   field :pattern, 2, repeated: true, type: :string
@@ -90,7 +101,10 @@ defmodule Google.Api.ResourceReference do
   an API resource.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.ResourceReference",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type, 1, type: :string
   field :child_type, 2, type: :string, json_name: "childType"

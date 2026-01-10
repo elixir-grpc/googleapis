@@ -11,7 +11,10 @@ defmodule Google.Type.PhoneNumber.ShortCode do
   country calling code (e.g. US and CA).
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.PhoneNumber.ShortCode",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :region_code, 1, type: :string, json_name: "regionCode"
   field :number, 2, type: :string
@@ -47,7 +50,10 @@ defmodule Google.Type.PhoneNumber do
     - https://github.com/google/libphonenumber
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.PhoneNumber",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :kind, 0
 

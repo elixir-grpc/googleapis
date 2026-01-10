@@ -33,7 +33,10 @@ defmodule Google.Type.Expr do
   documentation for additional information.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Expr",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :expression, 1, type: :string
   field :title, 2, type: :string

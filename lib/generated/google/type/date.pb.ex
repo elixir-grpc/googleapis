@@ -15,7 +15,10 @@ defmodule Google.Type.Date do
   `google.protobuf.Timestamp`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Date",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :year, 1, type: :int32
   field :month, 2, type: :int32

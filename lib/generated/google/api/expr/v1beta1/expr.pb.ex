@@ -3,7 +3,10 @@ defmodule Google.Api.Expr.V1beta1.ParsedExpr do
   An expression together with source information as returned by the parser.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.ParsedExpr",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :expr, 2, type: Google.Api.Expr.V1beta1.Expr
   field :source_info, 3, type: Google.Api.Expr.V1beta1.SourceInfo, json_name: "sourceInfo"
@@ -15,7 +18,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.Ident do
   An identifier expression. e.g. `request`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.Ident",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 1, type: :string
 end
@@ -25,7 +31,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.Select do
   A field selection expression. e.g. `request.auth`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.Select",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :operand, 1, type: Google.Api.Expr.V1beta1.Expr
   field :field, 2, type: :string
@@ -39,7 +48,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.Call do
   For example, `value == 10`, `size(map_value)`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.Call",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :target, 1, type: Google.Api.Expr.V1beta1.Expr
   field :function, 2, type: :string
@@ -54,7 +66,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.CreateList do
   `dyn([1, 'hello', 2.0])`
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.CreateList",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :elements, 1, repeated: true, type: Google.Api.Expr.V1beta1.Expr
 end
@@ -64,7 +79,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.CreateStruct.Entry do
   Represents an entry.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.CreateStruct.Entry",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :key_kind, 0
 
@@ -83,7 +101,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.CreateStruct do
   `types.MyType{field_id: 'value'}`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.CreateStruct",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type, 1, type: :string
   field :entries, 2, repeated: true, type: Google.Api.Expr.V1beta1.Expr.CreateStruct.Entry
@@ -119,7 +140,10 @@ defmodule Google.Api.Expr.V1beta1.Expr.Comprehension do
   types, the macro tests whether the property `x` is defined on `m`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr.Comprehension",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :iter_var, 1, type: :string, json_name: "iterVar"
   field :iter_range, 2, type: Google.Api.Expr.V1beta1.Expr, json_name: "iterRange"
@@ -149,7 +173,10 @@ defmodule Google.Api.Expr.V1beta1.Expr do
   the function declaration `startsWith`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Expr",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :expr_kind, 0
 
@@ -200,7 +227,10 @@ defmodule Google.Api.Expr.V1beta1.Literal do
   `true`, `null`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Literal",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :constant_kind, 0
 

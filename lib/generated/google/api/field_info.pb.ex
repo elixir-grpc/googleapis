@@ -4,7 +4,11 @@ defmodule Google.Api.FieldInfo.Format do
   by either an RFC defined by the IETF or a Google-defined AIP.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.api.FieldInfo.Format",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :FORMAT_UNSPECIFIED, 0
   field :UUID4, 1
@@ -18,7 +22,10 @@ defmodule Google.Api.FieldInfo do
   Rich semantic information of an API field beyond basic typing.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.FieldInfo",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :format, 1, type: Google.Api.FieldInfo.Format, enum: true
 
@@ -33,7 +40,10 @@ defmodule Google.Api.TypeReference do
   A reference to a message type, for use in [FieldInfo][google.api.FieldInfo].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.TypeReference",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type_name, 1, type: :string, json_name: "typeName"
 end

@@ -7,7 +7,10 @@ defmodule Google.Type.LatLng do
   standard</a>. Values must be within normalized ranges.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.LatLng",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :latitude, 1, type: :double
   field :longitude, 2, type: :double

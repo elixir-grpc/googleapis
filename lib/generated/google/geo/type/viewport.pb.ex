@@ -37,7 +37,10 @@ defmodule Google.Geo.Type.Viewport do
   }
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.geo.type.Viewport",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :low, 1, type: Google.Type.LatLng
   field :high, 2, type: Google.Type.LatLng

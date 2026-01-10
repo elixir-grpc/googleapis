@@ -4,7 +4,11 @@ defmodule Google.Api.LaunchStage do
   Launch Stages](https://cloud.google.com/terms/launch-stages).
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.api.LaunchStage",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :LAUNCH_STAGE_UNSPECIFIED, 0
   field :UNIMPLEMENTED, 6

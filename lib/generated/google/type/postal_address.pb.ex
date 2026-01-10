@@ -19,7 +19,10 @@ defmodule Google.Type.PostalAddress do
   https://support.google.com/business/answer/6397478
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.PostalAddress",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :revision, 1, type: :int32
   field :region_code, 2, type: :string, json_name: "regionCode"
