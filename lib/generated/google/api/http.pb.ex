@@ -5,7 +5,7 @@ defmodule Google.Api.Http do
   to one or more HTTP REST API methods.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf, full_name: "google.api.Http", protoc_gen_elixir_version: "0.16.0", syntax: :proto3
 
   field :rules, 1, repeated: true, type: Google.Api.HttpRule
 
@@ -280,7 +280,10 @@ defmodule Google.Api.HttpRule do
   Transcoding implementations may not support this feature.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.HttpRule",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :pattern, 0
 
@@ -305,7 +308,10 @@ defmodule Google.Api.CustomHttpPattern do
   A custom pattern is used for defining custom HTTP verb.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.CustomHttpPattern",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :kind, 1, type: :string
   field :path, 2, type: :string

@@ -8,7 +8,10 @@ defmodule Google.Type.Interval do
   When both start and end are unspecified, the interval matches any time.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Interval",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime"
   field :end_time, 2, type: Google.Protobuf.Timestamp, json_name: "endTime"

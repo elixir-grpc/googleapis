@@ -4,7 +4,10 @@ defmodule Google.Longrunning.Operation do
   network API call.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.Operation",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :result, 0
 
@@ -21,7 +24,10 @@ defmodule Google.Longrunning.GetOperationRequest do
   [Operations.GetOperation][google.longrunning.Operations.GetOperation].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.GetOperationRequest",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 1, type: :string
 end
@@ -32,12 +38,16 @@ defmodule Google.Longrunning.ListOperationsRequest do
   [Operations.ListOperations][google.longrunning.Operations.ListOperations].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.ListOperationsRequest",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 4, type: :string
   field :filter, 1, type: :string
   field :page_size, 2, type: :int32, json_name: "pageSize"
   field :page_token, 3, type: :string, json_name: "pageToken"
+  field :return_partial_success, 5, type: :bool, json_name: "returnPartialSuccess"
 end
 
 defmodule Google.Longrunning.ListOperationsResponse do
@@ -46,10 +56,14 @@ defmodule Google.Longrunning.ListOperationsResponse do
   [Operations.ListOperations][google.longrunning.Operations.ListOperations].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.ListOperationsResponse",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :operations, 1, repeated: true, type: Google.Longrunning.Operation
   field :next_page_token, 2, type: :string, json_name: "nextPageToken"
+  field :unreachable, 3, repeated: true, type: :string, deprecated: false
 end
 
 defmodule Google.Longrunning.CancelOperationRequest do
@@ -58,7 +72,10 @@ defmodule Google.Longrunning.CancelOperationRequest do
   [Operations.CancelOperation][google.longrunning.Operations.CancelOperation].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.CancelOperationRequest",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 1, type: :string
 end
@@ -69,7 +86,10 @@ defmodule Google.Longrunning.DeleteOperationRequest do
   [Operations.DeleteOperation][google.longrunning.Operations.DeleteOperation].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.DeleteOperationRequest",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 1, type: :string
 end
@@ -80,7 +100,10 @@ defmodule Google.Longrunning.WaitOperationRequest do
   [Operations.WaitOperation][google.longrunning.Operations.WaitOperation].
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.WaitOperationRequest",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :name, 1, type: :string
   field :timeout, 2, type: Google.Protobuf.Duration
@@ -100,7 +123,10 @@ defmodule Google.Longrunning.OperationInfo do
       }
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.longrunning.OperationInfo",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :response_type, 1, type: :string, json_name: "responseType"
   field :metadata_type, 2, type: :string, json_name: "metadataType"

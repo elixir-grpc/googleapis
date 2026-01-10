@@ -9,7 +9,10 @@ defmodule Google.Type.Decimal do
   [decimal.Decimal]: https://docs.python.org/3/library/decimal.html
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Decimal",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :value, 1, type: :string
 end

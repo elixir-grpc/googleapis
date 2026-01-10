@@ -1,5 +1,9 @@
 defmodule Google.Rpc.Context.AttributeContext.Peer.LabelsEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Peer.LabelsEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :string
   field :value, 2, type: :string
@@ -13,7 +17,10 @@ defmodule Google.Rpc.Context.AttributeContext.Peer do
   `principal` and `labels` as appropriate.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Peer",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :ip, 1, type: :string
   field :port, 2, type: :int64
@@ -34,7 +41,10 @@ defmodule Google.Rpc.Context.AttributeContext.Api do
   by Google APIs, Istio, and OpenAPI.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Api",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :service, 1, type: :string
   field :operation, 2, type: :string
@@ -49,7 +59,10 @@ defmodule Google.Rpc.Context.AttributeContext.Auth do
   correlate to concepts in other standards.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Auth",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :principal, 1, type: :string
   field :audiences, 2, repeated: true, type: :string
@@ -59,7 +72,11 @@ defmodule Google.Rpc.Context.AttributeContext.Auth do
 end
 
 defmodule Google.Rpc.Context.AttributeContext.Request.HeadersEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Request.HeadersEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :string
   field :value, 2, type: :string
@@ -72,7 +89,10 @@ defmodule Google.Rpc.Context.AttributeContext.Request do
   the actual request to an equivalent HTTP request.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Request",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :id, 1, type: :string
   field :method, 2, type: :string
@@ -94,7 +114,11 @@ defmodule Google.Rpc.Context.AttributeContext.Request do
 end
 
 defmodule Google.Rpc.Context.AttributeContext.Response.HeadersEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Response.HeadersEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :string
   field :value, 2, type: :string
@@ -106,7 +130,10 @@ defmodule Google.Rpc.Context.AttributeContext.Response do
   generally models semantics of an HTTP response.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Response",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :code, 1, type: :int64
   field :size, 2, type: :int64
@@ -121,14 +148,22 @@ defmodule Google.Rpc.Context.AttributeContext.Response do
 end
 
 defmodule Google.Rpc.Context.AttributeContext.Resource.LabelsEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Resource.LabelsEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :string
   field :value, 2, type: :string
 end
 
 defmodule Google.Rpc.Context.AttributeContext.Resource.AnnotationsEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Resource.AnnotationsEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :string
   field :value, 2, type: :string
@@ -141,7 +176,10 @@ defmodule Google.Rpc.Context.AttributeContext.Resource do
   example, a file stored on a network storage service.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext.Resource",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :service, 1, type: :string
   field :name, 2, type: :string
@@ -188,7 +226,10 @@ defmodule Google.Rpc.Context.AttributeContext do
   a system.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.rpc.context.AttributeContext",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :origin, 7, type: Google.Rpc.Context.AttributeContext.Peer
   field :source, 1, type: Google.Rpc.Context.AttributeContext.Peer

@@ -26,7 +26,10 @@ defmodule Google.Type.DateTime do
   document and validate your application's limitations.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.DateTime",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :time_offset, 0
 
@@ -47,7 +50,10 @@ defmodule Google.Type.TimeZone do
   [IANA Time Zone Database](https://www.iana.org/time-zones).
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.TimeZone",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :id, 1, type: :string
   field :version, 2, type: :string

@@ -57,7 +57,10 @@ defmodule Google.Type.Quaternion do
   negative.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Quaternion",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :x, 1, type: :double
   field :y, 2, type: :double

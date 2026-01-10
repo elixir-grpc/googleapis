@@ -8,7 +8,11 @@ defmodule Google.Api.FieldBehavior do
   Note: This enum **may** receive new values in the future.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.api.FieldBehavior",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :FIELD_BEHAVIOR_UNSPECIFIED, 0
   field :OPTIONAL, 1

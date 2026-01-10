@@ -3,7 +3,10 @@ defmodule Google.Api.Expr.V1alpha1.EvalState.Result do
   A single evalution result.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.EvalState.Result",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :expr, 1, type: :int64
   field :value, 2, type: :int64
@@ -16,7 +19,10 @@ defmodule Google.Api.Expr.V1alpha1.EvalState do
   Can represent an inital, partial, or completed state of evaluation.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.EvalState",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :values, 1, repeated: true, type: Google.Api.Expr.V1alpha1.ExprValue
   field :results, 3, repeated: true, type: Google.Api.Expr.V1alpha1.EvalState.Result
@@ -27,7 +33,10 @@ defmodule Google.Api.Expr.V1alpha1.ExprValue do
   The value of an evaluated expression.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.ExprValue",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :kind, 0
 
@@ -43,7 +52,10 @@ defmodule Google.Api.Expr.V1alpha1.ErrorSet do
   The errors included depend on the context. See `ExprValue.error`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.ErrorSet",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :errors, 1, repeated: true, type: Google.Rpc.Status
 end
@@ -55,7 +67,10 @@ defmodule Google.Api.Expr.V1alpha1.UnknownSet do
   The unknowns included depend on the context. See `ExprValue.unknown`.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.UnknownSet",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :exprs, 1, repeated: true, type: :int64
 end
