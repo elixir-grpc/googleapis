@@ -3,7 +3,10 @@ defmodule Google.Api.Expr.V1beta1.Decl do
   A declaration.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.Decl",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :kind, 0
 
@@ -22,7 +25,10 @@ defmodule Google.Api.Expr.V1beta1.DeclType do
   and dispatching.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.DeclType",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :id, 1, type: :int32
   field :type, 2, type: :string
@@ -38,7 +44,10 @@ defmodule Google.Api.Expr.V1beta1.IdentDecl do
   An identifier declaration.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.IdentDecl",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type, 3, type: Google.Api.Expr.V1beta1.DeclType
   field :value, 4, type: Google.Api.Expr.V1beta1.Expr
@@ -49,7 +58,10 @@ defmodule Google.Api.Expr.V1beta1.FunctionDecl do
   A function declaration.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.FunctionDecl",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :args, 1, repeated: true, type: Google.Api.Expr.V1beta1.IdentDecl
   field :return_type, 2, type: Google.Api.Expr.V1beta1.DeclType, json_name: "returnType"

@@ -1,5 +1,5 @@
 defmodule Google.Api.PbExtension do
-  use Protobuf, protoc_gen_elixir_version: "0.15.0"
+  use Protobuf, protoc_gen_elixir_version: "0.16.0"
 
   extend Google.Protobuf.MethodOptions, :http, 72_295_728,
     optional: true,
@@ -51,6 +51,10 @@ defmodule Google.Api.PbExtension do
   extend Google.Protobuf.MessageOptions, :resource, 1053,
     optional: true,
     type: Google.Api.ResourceDescriptor
+
+  extend Google.Protobuf.MethodOptions, :routing, 72_295_729,
+    optional: true,
+    type: Google.Api.RoutingRule
 
   extend Google.Protobuf.EnumOptions, :enum_visibility, 72_295_727,
     optional: true,

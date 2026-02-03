@@ -1,5 +1,9 @@
 defmodule Google.Api.Expr.V1beta1.SourceInfo.PositionsEntry do
-  use Protobuf, map: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.SourceInfo.PositionsEntry",
+    map: true,
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: :int32
   field :value, 2, type: :int32
@@ -10,7 +14,10 @@ defmodule Google.Api.Expr.V1beta1.SourceInfo do
   Source information collected at parse time.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.SourceInfo",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :location, 2, type: :string
   field :line_offsets, 3, repeated: true, type: :int32, json_name: "lineOffsets"
@@ -26,7 +33,10 @@ defmodule Google.Api.Expr.V1beta1.SourcePosition do
   A specific position in source.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1beta1.SourcePosition",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :location, 1, type: :string
   field :offset, 2, type: :int32

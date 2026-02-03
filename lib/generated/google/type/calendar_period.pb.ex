@@ -5,7 +5,11 @@ defmodule Google.Type.CalendarPeriod do
   `CalendarPeriod`." All calendar times begin at midnight UTC.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.type.CalendarPeriod",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :CALENDAR_PERIOD_UNSPECIFIED, 0
   field :DAY, 1

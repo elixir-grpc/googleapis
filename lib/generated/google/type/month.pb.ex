@@ -3,7 +3,11 @@ defmodule Google.Type.Month do
   Represents a month in the Gregorian calendar.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.type.Month",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :MONTH_UNSPECIFIED, 0
   field :JANUARY, 1

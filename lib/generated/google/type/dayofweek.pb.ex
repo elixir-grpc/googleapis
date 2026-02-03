@@ -3,7 +3,11 @@ defmodule Google.Type.DayOfWeek do
   Represents a day of the week.
   """
 
-  use Protobuf, enum: true, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    enum: true,
+    full_name: "google.type.DayOfWeek",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :DAY_OF_WEEK_UNSPECIFIED, 0
   field :MONDAY, 1

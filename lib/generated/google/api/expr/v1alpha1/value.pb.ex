@@ -7,7 +7,10 @@ defmodule Google.Api.Expr.V1alpha1.Value do
   Contains representations for CEL runtime values.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.Value",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   oneof :kind, 0
 
@@ -40,7 +43,10 @@ defmodule Google.Api.Expr.V1alpha1.EnumValue do
   An enum value.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.EnumValue",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :type, 1, type: :string
   field :value, 2, type: :int32
@@ -54,7 +60,10 @@ defmodule Google.Api.Expr.V1alpha1.ListValue do
   required for use in a 'oneof'.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.ListValue",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :values, 1, repeated: true, type: Google.Api.Expr.V1alpha1.Value
 end
@@ -64,7 +73,10 @@ defmodule Google.Api.Expr.V1alpha1.MapValue.Entry do
   An entry in the map.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.MapValue.Entry",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :key, 1, type: Google.Api.Expr.V1alpha1.Value
   field :value, 2, type: Google.Api.Expr.V1alpha1.Value
@@ -78,7 +90,10 @@ defmodule Google.Api.Expr.V1alpha1.MapValue do
   required for use in a 'oneof'.
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.api.expr.v1alpha1.MapValue",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :entries, 1, repeated: true, type: Google.Api.Expr.V1alpha1.MapValue.Entry
 end

@@ -126,7 +126,10 @@ defmodule Google.Type.Color do
       // ...
   """
 
-  use Protobuf, protoc_gen_elixir_version: "0.15.0", syntax: :proto3
+  use Protobuf,
+    full_name: "google.type.Color",
+    protoc_gen_elixir_version: "0.16.0",
+    syntax: :proto3
 
   field :red, 1, type: :float
   field :green, 2, type: :float
